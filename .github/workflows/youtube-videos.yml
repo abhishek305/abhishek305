@@ -1,0 +1,21 @@
+# Pulls the latest Dexter Notes uploads from the YouTube RSS feed into README.md
+# (between the YOUTUBE:START / YOUTUBE:END markers). Runs Mon + Thu, or on demand.
+name: Latest YouTube videos
+on:
+  schedule:
+    - cron: '30 3 * * 1,4'   # 09:00 IST Monday and Thursday
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCsNLXeSOdlcW5-bJ12PlxSw'
+          comment_tag_name: 'YOUTUBE'
+          max_post_count: 5
+          template: '- 🎬 [$title]($url)$newline'
+          commit_message: 'Update latest YouTube videos'

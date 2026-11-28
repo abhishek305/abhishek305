@@ -69,6 +69,15 @@ I'm a **Software Engineer III** on the **Command Center** team at **[OpenGov](ht
 
 ---
 
+## 🎥 Latest on Dexter Notes
+
+Short, visual explainers on engineering and AI — **[subscribe on YouTube](https://www.youtube.com/@dexternotess)**.
+
+<!-- YOUTUBE:START -->
+<!-- YOUTUBE:END -->
+
+---
+
 ## 🏆 Highlights & Achievements
 
 **At Contentstack**
