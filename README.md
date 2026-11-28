@@ -1,19 +1,20 @@
 # Hi there, I'm Abhishek Ezhava! 👋
 
-### Senior Software Engineer
+### Software Engineer III @ [OpenGov](https://opengov.com) · Full-stack · AI-assisted engineering
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Senior Software Engineer** at [Contentstack](https://www.contentstack.com) with **6.5 years** of experience building **developer platforms**, **SDKs**, and **high-performance UI systems** using **React**, **Next.js**, **TypeScript**, and **Node.js**.
+I'm a **Software Engineer III** on the **Command Center** team at **[OpenGov](https://opengov.com)**, building modern cloud software for cities, counties and state agencies. I'm a full-stack engineer with **~7 years** of experience across **developer platforms**, **SDKs**, **MCP / AI agent tooling** and **high-performance UIs** using **React**, **Next.js**, **TypeScript** and **Node.js**.
 
-- 🤖 Primary engineer on **[MCP Profile Hub](https://www.contentstack.com/docs/developers/mcp-profile-hub)** — Contentstack's **Model Context Protocol** server that lets AI clients like Claude and Cursor operate a headless CMS safely
-- 🧰 Shipped **10 hosted tool catalogs, 180+ tools and 28 prebuilt profiles**, plus a bridge that turns customer automations and AI agents into callable MCP tools
+- 🏛️ Now at **OpenGov** — full-stack work on the Command Center team (joined Oct 2026)
+- 🧭 Creator of **[Keelson](https://github.com/abhishek305/keelson)** — an open-source, tool-neutral "staff-level engineer" kit for AI coding agents (Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI, ChatGPT)
+- 🤖 Previously **~6.5 years at [Contentstack](https://www.contentstack.com)** as a Senior Software Engineer — primary engineer on **[MCP Profile Hub](https://www.contentstack.com/docs/developers/mcp-profile-hub)**, the MCP server that lets AI clients like Claude and Cursor operate a headless CMS safely
 - 🔐 Comfortable owning a feature end to end — React UI, Node.js/NestJS services, **OAuth 2.0 / PKCE** security, and test automation
-- ⚙️ Experienced in **SDK Architecture**, **Design Systems**, and **Event-driven Platforms** (Kafka, CloudEvents)
-- 🧩 Passionate about **Developer Experience (DX)**, **Performance Optimization**, and **Scalable UI Patterns**
-- 👨‍🏫 Mentor and contributor to **DX enablement initiatives** within engineering teams
+- ⚙️ Experienced in **SDK Architecture**, **Design Systems**, **RAG pipelines** and **Event-driven Platforms** (Kafka, CloudEvents)
+- 🧩 Passionate about **Developer Experience (DX)**, **AI-assisted development workflows** and **Scalable UI Patterns**
+- 🎥 I explain engineering ideas on **[Dexter Notes](https://www.youtube.com/@dexternotess)** (YouTube)
 - 🌐 Portfolio: **[profile-site-navy-pi.vercel.app](https://profile-site-navy-pi.vercel.app/)**
 
 ---
@@ -60,6 +61,7 @@ I'm a **Senior Software Engineer** at [Contentstack](https://www.contentstack.co
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Keelson](https://github.com/abhishek305/keelson)** | Open-source "staff-level engineer" instruction kit for AI coding agents — spec-driven development, validated sub-agents, context handoff and self-improving rules. One core, thin adapters for Claude Code, Codex, OpenCode, Cursor, Copilot, Gemini CLI and ChatGPT. Install: `npx github:abhishek305/keelson init` | Markdown, Node.js, Agent Skills, Claude Code plugin |
 | **[architect-agent](https://github.com/abhishek305/architect-agent)** | Multi-agent documentation toolkit that interviews you as a Senior PM or Principal Engineer and generates PRDs, TDRs, user stories and Jira-ready CSVs | TypeScript, Node.js, Mastra.ai, multi-provider LLMs |
 | **[Crowdly](https://github.com/abhishek305/crowdly)** · [live](https://crowdly.contentstackapps.com) | Event discovery and booking platform on a composable DXP, with Lytics CDP segmentation and Automate workflows | React 19, TypeScript, Zod, Vite |
 | **[LaTeX Live Editor](https://github.com/abhishek305/latex-live-editor)** | Browser-based LaTeX editor with real-time compilation and side-by-side PDF preview — TeX engine runs client-side, no backend | React, TypeScript, WebAssembly |
@@ -69,14 +71,19 @@ I'm a **Senior Software Engineer** at [Contentstack](https://www.contentstack.co
 
 ## 🏆 Highlights & Achievements
 
+**At Contentstack**
+
 - 🤖 Built and shipped **MCP Profile Hub** — replaced hand-written Management API scripts with scoped, reusable AI tool profiles, secured with OAuth 2.0 PKCE, encrypted-at-rest tokens and server-side entitlements, backed by 66 test suites
 - 🔌 Made **customer automations and AI agents callable as MCP tools**, turning agent runs into deterministic, audited workflows
 - 📦 Delivered **Phase 2 of Contentstack's App MCP Server** — Hub-aligned manifest generation and a multi-region Developer Hub API client
 - 🧩 Architected **App SDK validation** across nested field types, cutting schema errors by **40%**
 - ⚡ Built **event-driven metadata resolution** using PostRobot — improved extension load time by **25%**
 - 🚀 Automated app version rollout with **Kafka + CloudEvents**, cutting manual maintenance by **40%**
+
+**Certifications & awards**
+
 - 🧠 Certified in *"Intro to MCP"* and *"Claude Code in Action"* by Anthropic
-- 🥇 **Above & Beyond Award (Q1 2023, Q3 2025)** for driving innovation and platform excellence
+- 🥇 **Above & Beyond Award (Q1 2023, Q3 2025)** at Contentstack for driving innovation and platform excellence
 - ☁️ **AWS Certified Cloud Practitioner**
 
 ### 📈 Contribution Activity
@@ -93,14 +100,16 @@ I'm a **Senior Software Engineer** at [Contentstack](https://www.contentstack.co
 
 ## 🤝 Let's Connect & Collaborate
 
-I'm always open to discussing **MCP and agent tooling**, **frontend architecture**, and **developer platforms**.
+I'm always open to discussing **AI-assisted engineering**, **MCP and agent tooling**, **frontend architecture**, and **developer platforms**.
 Let's connect if you're working on anything related to:
 
 - 🤖 **MCP & Agent Tooling** — servers, tool catalogs, and making agents deterministic
+- 🧭 **AI coding agents in the SDLC** — instruction kits, sub-agents and guardrails (see [Keelson](https://github.com/abhishek305/keelson))
 - 🧱 **SDK Architecture** — scalable, typed, developer-first SDKs
 - ⚛️ **React & TypeScript** — building performant, maintainable frontends
 - 🧩 **NestJS & Node.js** — modular backend architecture
 - 🌐 **Platform Engineering** — developer experience and automation at scale
+- 🏛️ **GovTech** — modern cloud software for the public sector
 
 ---
 
@@ -109,14 +118,14 @@ Let's connect if you're working on anything related to:
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://profile-site-navy-pi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-ezhava/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishek305)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/okaydexter)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dexternotess)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekshaji1994@gmail.com)
 
 ---
 
 <div align="center">
 
-**💡 "Elevating Developer Experience — one scalable UI at a time."**
+**💡 "Building software that makes engineers — and their AI agents — better at their jobs."**
 
 ⭐ **If you find my work helpful, consider starring my repositories!**
 
