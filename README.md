@@ -73,7 +73,11 @@ I'm a **Software Engineer III** on the **Command Center** team at **[OpenGov](ht
 
 Short, visual explainers on engineering and AI — **[subscribe on YouTube](https://www.youtube.com/@dexternotess)**.
 
-<!-- YOUTUBE:START -->
+<!-- YOUTUBE:START -->- 🎬 [GTA 6 Gameplay Walkthrough Part 2 - Life in Key Lento [4K] No Commentary](https://www.youtube.com/watch?v=Ean501dBCSU)
+- 🎬 [GTA 6 Chapter 1: Just Like Paradise[4k]](https://www.youtube.com/watch?v=yQMkj_cA6q8)
+- 🎬 [An AI Fixed Another AI Without Training It](https://www.youtube.com/watch?v=Tasm4bKjeb0)
+- 🎬 [How Games Like GTA 6 Fake an Entire City](https://www.youtube.com/watch?v=5qfWbu_JjdA)
+- 🎬 [How LiteLLM 1.107.0 Ran Without Import](https://www.youtube.com/shorts/BAzkdKUG8W8)
 <!-- YOUTUBE:END -->
 
 ---
