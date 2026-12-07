@@ -73,11 +73,11 @@ I'm a **Software Engineer III** on the **Command Center** team at **[OpenGov](ht
 
 Short, visual explainers on engineering and AI — **[subscribe on YouTube](https://www.youtube.com/@dexternotess)**.
 
-<!-- YOUTUBE:START -->- 🎬 [GTA 6 Gameplay Walkthrough Part 4 - Search the impound for the Phoenix  [4K] No Commentary](https://www.youtube.com/watch?v=cW3VikKOIGw)
+<!-- YOUTUBE:START -->- 🎬 [How Two Words Removed an AI&#39;s Safety Monitor](https://www.youtube.com/watch?v=CJ5VV6QlFoc)
+- 🎬 [DAYS GONE PART #27 End Part : 1 | PS5 | 4K Gameplay](https://www.youtube.com/watch?v=UaS33kOmLcM)
+- 🎬 [GTA 6 Gameplay Walkthrough Part 4 - Search the impound for the Phoenix  [4K] No Commentary](https://www.youtube.com/watch?v=cW3VikKOIGw)
 - 🎬 [Four Good Decisions Opened This Server](https://www.youtube.com/watch?v=Y2uwJRdPxi8)
 - 🎬 [GTA 6 Gameplay Walkthrough Part 3 - Exploring the Leonida Keys [4K] No Commentary](https://www.youtube.com/watch?v=5x4Yv48LqZU)
-- 🎬 [GTA 6 Gameplay Walkthrough Part 2 - Life in Key Lento [4K] No Commentary](https://www.youtube.com/watch?v=Ean501dBCSU)
-- 🎬 [GTA 6 Chapter 1: Just Like Paradise[4k]](https://www.youtube.com/watch?v=yQMkj_cA6q8)
 <!-- YOUTUBE:END -->
 
 ---
