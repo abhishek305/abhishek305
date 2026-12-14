@@ -73,11 +73,11 @@ I'm a **Software Engineer III** on the **Command Center** team at **[OpenGov](ht
 
 Short, visual explainers on engineering and AI — **[subscribe on YouTube](https://www.youtube.com/@dexternotess)**.
 
-<!-- YOUTUBE:START -->- 🎬 [A Data-Centre AI on a 12 GB Graphics Card](https://www.youtube.com/watch?v=IycyYifDaHU)
+<!-- YOUTUBE:START -->- 🎬 [Who Decides Which AI Is the Smartest?](https://www.youtube.com/watch?v=TOL8FZqolRY)
+- 🎬 [A Data-Centre AI on a 12 GB Graphics Card](https://www.youtube.com/watch?v=IycyYifDaHU)
 - 🎬 [GTA 6 Gameplay Walkthrough Part 5 - Free Roam in Key Lento [4K] No Commentary](https://www.youtube.com/watch?v=mBQTd5dMIcA)
 - 🎬 [How Two Words Removed an AI&#39;s Safety Monitor](https://www.youtube.com/watch?v=CJ5VV6QlFoc)
 - 🎬 [DAYS GONE PART #27 End Part : 1 | PS5 | 4K Gameplay](https://www.youtube.com/watch?v=UaS33kOmLcM)
-- 🎬 [GTA 6 Gameplay Walkthrough Part 4 - Search the impound for the Phoenix  [4K] No Commentary](https://www.youtube.com/watch?v=cW3VikKOIGw)
 <!-- YOUTUBE:END -->
 
 ---
